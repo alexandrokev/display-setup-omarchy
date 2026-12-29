@@ -1,0 +1,25 @@
+pkgname=display-setup
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Visual display configuration tool for Omarchy and Hyprland'
+arch=('x86_64' 'aarch64')
+license=('MIT')
+depends=('qt6-base' 'qt6-declarative' 'qt6-svg' 'qt6-wayland' 'hyprland')
+optdepends=('ddcutil: external monitor brightness control over DDC/CI'
+            'brightnessctl: built-in laptop display brightness control')
+makedepends=('gcc' 'make')
+source=()
+sha256sums=()
+
+build() {
+  cd "$startdir/.."
+  ./bin/build
+}
+
+package() {
+  cd "$startdir/.."
+  install -Dm755 build/display-setup "$pkgdir/usr/bin/display-setup"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 "$startdir/display-setup.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/display-setup.svg"
+  install -Dm644 "$startdir/display-setup.desktop" "$pkgdir/usr/share/applications/display-setup.desktop"
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Display Setup
+Comment=Arrange monitors, resolution, refresh rate, scaling, and profiles for Hyprland
+Exec=display-setup open
+Icon=display-setup
+Terminal=false
+Categories=Settings;HardwareSettings;Utility;
+Keywords=display;monitor;screen;resolution;refresh;hz;scaling;layout;hyprland;
+StartupWMClass=display-setup

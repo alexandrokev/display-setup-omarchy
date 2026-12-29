@@ -1,0 +1,8 @@
+{
+  "%n displays": { "one": "%n display", "other": "%n displays" },
+  "%n offline": { "one": "%n offline", "other": "%n offline" },
+  "%n warnings": { "one": "%n warning", "other": "%n warnings" },
+  "%n changes": { "one": "%n change", "other": "%n changes" },
+  "%n profiles": { "one": "%n profile", "other": "%n profiles" },
+  "Reverting in %n s": { "one": "Reverting in %n s", "other": "Reverting in %n s" }
+}

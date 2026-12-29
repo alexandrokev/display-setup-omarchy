@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="MonitorCanvas.qml">MonitorCanvas.qml</file>
+        <file alias="InspectorPanel.qml">InspectorPanel.qml</file>
+        <file alias="ProfilesDialog.qml">ProfilesDialog.qml</file>
+        <file alias="IdentifyOverlay.qml">IdentifyOverlay.qml</file>
+        <file alias="HelpOverlay.qml">HelpOverlay.qml</file>
+        <file alias="UiButton.qml">UiButton.qml</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>
